@@ -1,0 +1,16 @@
+{
+  "name": "aztik",
+  "version": "1.0.0",
+  "description": "AzTik - TikTok style application with live streaming and games",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static site'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": ["tiktok", "live-streaming", "games"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
